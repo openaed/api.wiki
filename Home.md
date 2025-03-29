@@ -75,3 +75,9 @@ Pass the token in the `Authorization` header.
       ]
     }
    ```
+
+## Filters
+Any endpoint that returns multiple defibrillators supports filters using query parameters.
+- `basic` (true/false) - Only return basic info: ID, OpenStreetMap ID, coordinates and access value
+- `order_by` - The column to order the results with
+- `order_direction` (asc/desc) - The direction to order the results in
