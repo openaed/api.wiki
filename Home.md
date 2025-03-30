@@ -3,7 +3,7 @@ Welcome to the OpenAED API!
 ## Authorisation
 
 An access token must be supplied with every request. If you are hosting the API yourself, you can make one using `php artisan api:new-access-token`.
-If you're trying to use the main OpenAED instance of the API, please contact [api@openaed.eu](mailto:api@openaed.eu) for a key.
+If you're trying to use the main OpenAED instance of the API, please contact [api@openaed.org](mailto:api@openaed.org) for a key.
 
 Pass the token in the `Authorization` header.
 
