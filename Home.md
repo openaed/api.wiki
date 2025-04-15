@@ -61,7 +61,7 @@ Pass the token in the `Authorization` header.
 - Defibrillators will have an extra `distance` key, also in metres.
 - Defibrillators will be ordered from closest to furthest
 
-### GET /api/defibrillators/area
+### POST /api/defibrillators/area
 - Get all defibrillators within an area.
 - Areas are limited to simple, non-intersecting polygons.
 - Make sure the last point is equal to the first point, so the area is closed.
