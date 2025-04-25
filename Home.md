@@ -46,7 +46,14 @@ Pass the token in the `Authorization` header.
         "model": null,
         "opening_hours": null,
         "image": null,
-        "address": "{\"full_address\":\"119, Dorpsstraat, St. Willebrord, Rucphen, Noord-Brabant, Nederland, 4711 EG, Nederland\",\"address\":{\"house_number\":\"119\", ... "country_code\":\"nl\"}}",
+        "address": {
+             "full_address": "<full address>",
+             "address": {
+                   "house_number": "12",
+                   "road": "Street name",
+                   ...
+             }
+        },
         "last_synced_at": "2025-03-25T12:02:37.000000Z",
         "operator": null
     },
